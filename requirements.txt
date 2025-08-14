@@ -2,3 +2,6 @@ crawl4ai
 pydantic-ai
 requests 
 streamlit
+playwright
+fastapi
+openai
